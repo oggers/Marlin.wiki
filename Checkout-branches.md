@@ -6,8 +6,11 @@ In order to clone the Marlin MyPrusai3:
 
 `$ git checkout MyPrusai3`
 
+
 To update Marlin MyPrusai3 (i.e. configuration.h):
 
-`$ git add configuration.h`
+`$ git add Configuration.h`
+
+`$ git commit -m "<message>"`
 
 `$ git push origin MyPrusai3` 
