@@ -22,9 +22,9 @@ Welcome to the Marlin wiki!
 
 `$ git fetch upstream`
 
-`$ git checkout master`
+`$ git checkout Development`
 
-`$ git merge upstream/master`
+`$ git merge upstream/Development`
 
 ## [Configure a remote for a fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
 
