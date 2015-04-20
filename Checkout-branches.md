@@ -32,5 +32,7 @@ To check if upstream is configured:
 
 `$ git remote -v`
 
+If upstream is not present configure it:
+
 `$ git remote add upstream git@github.com:MarlinFirmware/Marlin.git`
 
