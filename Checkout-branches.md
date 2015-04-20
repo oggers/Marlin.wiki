@@ -38,3 +38,12 @@ If upstream is not present configure it:
 
 `$ git remote add upstream git@github.com:MarlinFirmware/Marlin.git`
 
+##Delete a branch
+
+`$ git branch -D MyPrusai3`
+
+`$ git push origin --delete MyPrusai3`
+
+##Create a branch
+
+`$ git checkout -b MyPrusai3`
