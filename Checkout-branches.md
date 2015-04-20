@@ -6,6 +6,9 @@ In order to clone the Marlin MyPrusai3:
 
 `$ git checkout MyPrusai3`
 
+To update local repository:
+
+`$ git pull`
 
 To update Marlin MyPrusai3 (i.e. configuration.h):
 
